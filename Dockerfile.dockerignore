@@ -1,0 +1,5 @@
+**
+!cypress.firefox.config.js
+!cypress/
+!cypress/e2e/
+!cypress/e2e/firefox-smoke.js
