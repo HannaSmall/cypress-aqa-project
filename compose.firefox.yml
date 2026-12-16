@@ -1,0 +1,6 @@
+services:
+  cypress-firefox:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    platform: linux/amd64
