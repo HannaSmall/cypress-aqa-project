@@ -1,0 +1,12 @@
+name: Cypress in Docker
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  cypress-firefox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image and run Cypress in Firefox
+        run: docker compose -f compose.firefox.yml run --build --rm cypress-firefox
